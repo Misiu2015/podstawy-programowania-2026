@@ -1,2 +1,3 @@
-# instagram
-linijka tekstu
+# podstawy-programowania 
+zadania z codewars
+
